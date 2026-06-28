@@ -218,7 +218,7 @@ export default function App() {
             <div style={{ color: "white", fontSize: 17, fontWeight: 800, lineHeight: 1.4, marginBottom: 8 }}>想知道怎麼改善這些風險？</div>
             <div style={{ color: "#94A3B8", fontSize: 13, lineHeight: 1.6, marginBottom: 20 }}>在 Instagram 或 LINE 留言「<span style={{ color: BRAND.gold, fontWeight: 700 }}>健檢</span>」，<br />資產健檢室顧問團隊將為你提供一對一諮詢，幫你找出資產傳承的潛在風險。</div>
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-              <a href="https://www.instagram.com/jacko9319" target="_blank" rel="noopener noreferrer" style={{ background: BRAND.gold, color: BRAND.navy, borderRadius: 10, padding: "14px 0", fontSize: 14, fontWeight: 800, textDecoration: "none", display: "block" }}>IG 留言「健檢」→ @jacko9319</a>
+              <a href="https://asset-checklist-one.vercel.app" target="_blank" rel="noopener noreferrer" style={{ background: BRAND.gold, color: BRAND.navy, borderRadius: 10, padding: "14px 0", fontSize: 14, fontWeight: 800, textDecoration: "none", display: "block" }}>立即開始資產傳承健檢</a>
               <a href="https://line.me/R/ti/p/@assetcheck.tw" target="_blank" rel="noopener noreferrer" style={{ background: "#06C755", color: "white", borderRadius: 10, padding: "14px 0", fontSize: 14, fontWeight: 800, textDecoration: "none", display: "block" }}>LINE 加入 @assetcheck.tw</a>
             </div>
           </div>
