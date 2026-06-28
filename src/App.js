@@ -216,14 +216,14 @@ export default function App() {
           <div style={{ background: BRAND.navy, borderRadius: 16, padding: "28px 24px", marginBottom: 16, textAlign: "center" }}>
             <div style={{ fontSize: 24, marginBottom: 12 }}>📱</div>
             <div style={{ color: "white", fontSize: 17, fontWeight: 800, lineHeight: 1.4, marginBottom: 8 }}>想知道怎麼改善這些風險？</div>
-            <div style={{ color: "#94A3B8", fontSize: 13, lineHeight: 1.6, marginBottom: 20 }}>在 Instagram 或 LINE 留言「<span style={{ color: BRAND.gold, fontWeight: 700 }}>健檢</span>」，<br />Jacko 會提供一對一諮詢，幫你找出你的資產傳承漏洞。</div>
+            <div style={{ color: "#94A3B8", fontSize: 13, lineHeight: 1.6, marginBottom: 20 }}>在 Instagram 或 LINE 留言「<span style={{ color: BRAND.gold, fontWeight: 700 }}>健檢</span>」，<br />資產健檢室顧問團隊將為你提供一對一諮詢，幫你找出資產傳承的潛在風險。</div>
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
               <a href="https://www.instagram.com/jacko9319" target="_blank" rel="noopener noreferrer" style={{ background: BRAND.gold, color: BRAND.navy, borderRadius: 10, padding: "14px 0", fontSize: 14, fontWeight: 800, textDecoration: "none", display: "block" }}>IG 留言「健檢」→ @jacko9319</a>
               <a href="https://line.me/R/ti/p/@assetcheck.tw" target="_blank" rel="noopener noreferrer" style={{ background: "#06C755", color: "white", borderRadius: 10, padding: "14px 0", fontSize: 14, fontWeight: 800, textDecoration: "none", display: "block" }}>LINE 加入 @assetcheck.tw</a>
             </div>
           </div>
           <button onClick={restart} style={{ width: "100%", padding: "14px 0", border: `2px solid ${BRAND.navy}`, borderRadius: 10, background: "transparent", color: BRAND.navy, fontSize: 14, fontWeight: 700, cursor: "pointer" }}>重新健檢</button>
-          <div style={{ textAlign: "center", marginTop: 20, color: BRAND.gray, fontSize: 11, lineHeight: 1.6 }}>本健檢表由資產健檢室 Jacko 設計，僅供初步風險評估，<br />不構成法律或稅務建議。實際規劃請洽專業顧問。</div>
+          <div style={{ textAlign: "center", marginTop: 20, color: BRAND.gray, fontSize: 11, lineHeight: 1.6 }}>本健檢表由資產健檢室設計，僅供初步風險評估，<br />不構成法律或稅務建議。實際規劃請洽專業顧問。</div>
         </div>
       )}
     </div>
